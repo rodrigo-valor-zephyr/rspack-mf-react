@@ -4,7 +4,6 @@ import { defineConfig } from '@rspack/cli';
 import { rspack } from '@rspack/core';
 import { ReactRefreshRspackPlugin } from '@rspack/plugin-react-refresh';
 import { ModuleFederationPlugin } from '@module-federation/enhanced/rspack';
-import { withZephyr } from 'zephyr-rspack-plugin';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const isDev = process.env.NODE_ENV === 'development';
@@ -99,4 +98,4 @@ const config = defineConfig({
   },
 });
 
-export default process.env.WITH_ZE ? withZephyr()(config) : config;
+export default config;
