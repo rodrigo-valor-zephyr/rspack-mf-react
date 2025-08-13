@@ -64,7 +64,7 @@ const config = defineConfig({
   },
   plugins: [
     new rspack.HtmlRspackPlugin({
-      template: './index.html',
+      template: './src/index.html',
       favicon: './src/favicon.svg',
     }),
 

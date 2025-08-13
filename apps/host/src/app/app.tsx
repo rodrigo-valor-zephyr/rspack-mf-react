@@ -8,9 +8,7 @@ const Table = lazy(() => import('remote/Module'));
  * Fixes needed from this will need to be applied
  * where the type is being used.
  */
-type BrokenTableData = TableData & {
-  address: string;
-};
+type BrokenTableData = TableData;
 
 /**
  * PLEASE READ!

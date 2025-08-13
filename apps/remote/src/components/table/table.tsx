@@ -77,6 +77,7 @@ const totalLetterNumbers = (data: TableData[]): string => {
     const letters = person.name.toUpperCase().split('');
     letters.forEach((letter) => {
       if (letter === ' ') return;
+      if (!letterMap[letter]) letterMap[letter] = 0;
       letterMap[letter]++;
     });
   });
@@ -90,9 +91,9 @@ const totalLetterNumbers = (data: TableData[]): string => {
 const averageAge = (data: TableData[]): number => {
   const totalAge = data.reduce((acc, person) => {
     return acc + person.age;
-  }, '');
+  }, 0);
 
-  return +totalAge / data.length;
+  return totalAge / data.length;
 };
 
 export default Table;

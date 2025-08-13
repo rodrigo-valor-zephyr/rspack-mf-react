@@ -71,7 +71,7 @@ const config = defineConfig({
       name: 'remote',
       filename: 'remoteEntry.js',
       exposes: {
-        './ExposedModule': './src/remote-entry.ts',
+        './Module': './src/remote-entry.ts',
       },
       shared: {
         react: {
